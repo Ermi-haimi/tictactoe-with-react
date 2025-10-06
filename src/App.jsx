@@ -1,12 +1,12 @@
 
 import './App.css'
+import Board from './Board/Board.jsx'
 
 function App() {
-  const [count, setCount] = useState(0)
 
   return (
     <>
-      
+      <Board />
     </>
   )
 }
